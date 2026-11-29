@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-28T18:44:09.108158+00:00",
+  "ultima_atualizacao": "2026-11-29T01:57:27.252302+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-11-29T01:57:27.252267+00:00",
+      "horario_brt": "29/11/2026 01:57:27",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 103.1,
+      "slug": "trabuco-na-fazenda-o-amor-que-o-mercado-sempre-qui",
+      "titulo": "TRABUCO NA FAZENDA: O AMOR QUE O MERCADO SEMPRE QUIS",
+      "imagem_tamanho_kb": 98.5,
+      "audio_tamanho_kb": 1053.6
+    },
     {
       "timestamp": "2026-11-28T18:44:09.108113+00:00",
       "horario_brt": "28/11/2026 18:44:09",
@@ -215,41 +226,9 @@
       "titulo": "O FERIADO ESTATAL: LULA DECRETA A SEMANA COM DOIS DOMINGOS",
       "imagem_tamanho_kb": 100.5,
       "audio_tamanho_kb": 1033.7
-    },
-    {
-      "timestamp": "2026-11-19T02:25:22.542282+00:00",
-      "horario_brt": "19/11/2026 02:25:22",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 70.7,
-      "slug": "o-balcao-de-negocios-da-dosimetria",
-      "titulo": "O BALCÃO DE NEGÓCIOS DA DOSIMETRIA",
-      "imagem_tamanho_kb": 95.0,
-      "audio_tamanho_kb": 746.4
     }
   ],
   "radar_pautas": [
-    {
-      "titulo": "Dino suspende tramitação de emendas de Flávio Bolsonaro para 2027 e pede ao Senado explicações sobre atuação do senador",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/dino-suspende-tramitacao-de-emendas-de-flavio-bolsonaro-para-2027-ministro-pediu-que-senado-explique-atuacao-do-senador-de-fora-do-pais.ghtml",
-      "score": 111.6,
-      "data_pub": "Fri, 27 Nov 2026 19:27:37 -0000"
-    },
-    {
-      "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
-      "score": 100.8,
-      "data_pub": "Fri, 27 Nov 2026 18:50:34 -0000"
-    },
-    {
-      "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-      "fonte": "Agência Brasil - Política",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-      "score": 100.5,
-      "data_pub": "Fri, 27 Nov 2026 17:41:00 -0300"
-    },
     {
       "titulo": "Paulo Guedes, Haddad e Durigan: quem foram os últimos ministros da Fazenda do Brasil antes da escolha de Trabuco",
       "fonte": "G1 Política",
@@ -258,11 +237,32 @@
       "data_pub": "Fri, 27 Nov 2026 07:00:02 -0000"
     },
     {
+      "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
+      "score": 90.8,
+      "data_pub": "Fri, 27 Nov 2026 18:50:34 -0000"
+    },
+    {
+      "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
+      "fonte": "Agência Brasil - Política",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
+      "score": 90.5,
+      "data_pub": "Fri, 27 Nov 2026 17:41:00 -0300"
+    },
+    {
       "titulo": "'Efeito Trabuco': setores financeiro e produtivo veem 'sinal positivo', ala da esquerda critica; veja a repercussão",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/economia/noticia/2026/11/27/setores-repercutem-trabuco.ghtml",
       "score": 84.8,
       "data_pub": "Fri, 27 Nov 2026 11:33:20 -0000"
+    },
+    {
+      "titulo": "Trabuco no Ministério da Fazenda: como reagiram parlamentares da esquerda e da direita",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/27/trabuco-no-ministerio-da-fazenda-repercussao-parlamentares.ghtml",
+      "score": 83.6,
+      "data_pub": "Fri, 27 Nov 2026 14:25:41 -0000"
     }
   ]
 }
