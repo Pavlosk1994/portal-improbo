@@ -13,6 +13,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://improbo.vercel.app/artigos/a-paz-dos-ternos-lula-e-o-congresso-na-reforma.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://improbo.vercel.app/artigos/trabuco-na-fazenda-o-amor-que-o-mercado-sempre-qui.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -397,18 +403,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://improbo.vercel.app/artigos/o-despacho-do-travesseiro-lula-governa-de-curativo-no-alvorada.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://improbo.vercel.app/artigos/o-relogio-do-fim-do-mundo-stf-espera-relatorio-final-da-pf.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://improbo.vercel.app/artigos/o-pacto-do-abraco-de-afogado-pt-se-une-ao-pl-pela-camara.html</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -421,19 +415,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://improbo.vercel.app/artigos/o-relogio-do-fim-do-mundo-stf-espera-relatorio-final-da-pf.html</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://improbo.vercel.app/artigos/o-herdeiro-do-condado-flavio-bolsonaro-acena-ao-centrao-para-2026.html</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://improbo.vercel.app/artigos/o-diva-da-estrela-pt-entra-em-crise-pos-eleicoes-municipais.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://improbo.vercel.app/artigos/o-senhor-do-mapa-gilberto-kassab-vence-as-eleicoes-em-silencio.html</loc>
+    <loc>https://improbo.vercel.app/artigos/o-despacho-do-travesseiro-lula-governa-de-curativo-no-alvorada.html</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -452,6 +446,18 @@
   </url>
   <url>
     <loc>https://improbo.vercel.app/artigos/a-santa-ceia-da-anistia-flavio-bolsonaro-negocia-perdao-no-congresso.html</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://improbo.vercel.app/artigos/o-senhor-do-mapa-gilberto-kassab-vence-as-eleicoes-em-silencio.html</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://improbo.vercel.app/artigos/o-diva-da-estrela-pt-entra-em-crise-pos-eleicoes-municipais.html</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

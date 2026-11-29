@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-29T01:57:27.252302+00:00",
+  "ultima_atualizacao": "2026-11-29T19:04:37.775365+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-11-29T19:04:37.775330+00:00",
+      "horario_brt": "29/11/2026 19:04:37",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 55.2,
+      "slug": "a-paz-dos-ternos-lula-e-o-congresso-na-reforma",
+      "titulo": "A PAZ DOS TERNOS: LULA E O CONGRESSO NA REFORMA",
+      "imagem_tamanho_kb": 94.9,
+      "audio_tamanho_kb": 809.0
+    },
     {
       "timestamp": "2026-11-29T01:57:27.252267+00:00",
       "horario_brt": "29/11/2026 01:57:27",
@@ -215,33 +226,29 @@
       "titulo": "O MILAGRE DA CARIDADE COM O CARTÃO DOS OUTROS",
       "imagem_tamanho_kb": 94.8,
       "audio_tamanho_kb": 974.1
-    },
-    {
-      "timestamp": "2026-11-19T19:26:52.729271+00:00",
-      "horario_brt": "19/11/2026 19:26:52",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 103.2,
-      "slug": "o-feriado-estatal-lula-decreta-a-semana-com-dois-d",
-      "titulo": "O FERIADO ESTATAL: LULA DECRETA A SEMANA COM DOIS DOMINGOS",
-      "imagem_tamanho_kb": 100.5,
-      "audio_tamanho_kb": 1033.7
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "Paulo Guedes, Haddad e Durigan: quem foram os últimos ministros da Fazenda do Brasil antes da escolha de Trabuco",
+      "titulo": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/paulo-guedes-haddad-e-durigan-quem-foram-os-ultimos-ministros-da-fazenda-do-brasil-antes-da-escolha-de-trabuco.ghtml",
-      "score": 94.4,
-      "data_pub": "Fri, 27 Nov 2026 07:00:02 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
+      "score": 147.6,
+      "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
     },
     {
-      "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
+      "titulo": "Congresso tem 150 propostas sobre mudanças do judiciário",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
-      "score": 90.8,
-      "data_pub": "Fri, 27 Nov 2026 18:50:34 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+      "score": 127.2,
+      "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
+    },
+    {
+      "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "score": 99.6,
+      "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
     },
     {
       "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
@@ -251,18 +258,11 @@
       "data_pub": "Fri, 27 Nov 2026 17:41:00 -0300"
     },
     {
-      "titulo": "'Efeito Trabuco': setores financeiro e produtivo veem 'sinal positivo', ala da esquerda critica; veja a repercussão",
+      "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/27/setores-repercutem-trabuco.ghtml",
-      "score": 84.8,
-      "data_pub": "Fri, 27 Nov 2026 11:33:20 -0000"
-    },
-    {
-      "titulo": "Trabuco no Ministério da Fazenda: como reagiram parlamentares da esquerda e da direita",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/trabuco-no-ministerio-da-fazenda-repercussao-parlamentares.ghtml",
-      "score": 83.6,
-      "data_pub": "Fri, 27 Nov 2026 14:25:41 -0000"
+      "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
+      "score": 82.8,
+      "data_pub": "Fri, 27 Nov 2026 18:50:34 -0000"
     }
   ]
 }

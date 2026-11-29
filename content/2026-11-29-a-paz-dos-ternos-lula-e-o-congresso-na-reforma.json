@@ -1,0 +1,43 @@
+{
+  "titulo": "A PAZ DOS TERNOS: LULA E O CONGRESSO NA REFORMA",
+  "subtitulo": "Especialistas apontam que a harmonia entre os Poderes depende apenas de um pequeno milagre de bilhão.",
+  "categoria": "Política Institucional",
+  "tempo_leitura": "3 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "Reforma do Judiciário com o Congresso novo é só o Executivo descobrindo quanto custa a paz universal.",
+  "legenda_imagem": "O delicado balé institucional onde cada pirueta custa uma emenda parlamentar.",
+  "prompt_caricatura": "Caricatura em estilo guache e nanquim de Lula e parlamentares negociando em uma mesa de jantar repleta de sacos de dinheiro com o símbolo do cifrão, traço expressivo no estilo Henfil, sem textos ou marcas",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian politicians Luiz Inacio Lula da Silva and congressmen negotiating around a banquet table filled with money bags, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A República entra mais uma vez no seu esporte favorito: o equobrídio aritmético entre o Executivo e um Congresso que desperta para 2027 com a faca, o queijo e o regimento interno nas mãos. A promessa de uma nova reforma do Judiciário surge no horizonte não como um anseio republicano de justiça rápida, mas como o clássico convite para um animado baile de cot Quadrilha, onde cada passo de valsa exige a liberação de uma portaria de verbas.",
+    "Segundo os analistas de plantão, o arranjo institucional exigirá paciência infinita e uma habilidade cirúrgica para acomodar os humores de deputados e senadores que descobriram na fiscalização da toga um excelente ativo de balcão. Afinal, discutir mandatos, blindagens e critérios de escolha de ministros sem ferir suscetibilidades togadas é o equivalente a desarmar uma ogiva nuclear usando apenas um par de hashis e muita diplomacia de gabinete.",
+    "Enquanto isso, nas altas rodas da Esplanada, o clima é de serena solenidade técnica. Os doutores da lei redigem pareceres de duzentas páginas explicando que a independência dos Poderes é um conceito altamente flexível, desde que acompanhada de relatórios de impacto orçamentário devidamente carimbados e repartidos entre as bancadas.",
+    "No fim da linha, a fatura dessa delicada engenharia constitucional continuará a ser entregue diretamente na caixa postal do contribuinte, que tem o privilégio exclusivo de financiar a reforma que promete harmonizar quem briga e empregar quem legisla."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "A harmonia entre os Poderes medida em centavos de emenda."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "O pacto federativo assinado com tinta invisível."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Onde o déficit vira investimento em estabilidade."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "A conta do acordo enviada sem aviso prévio."
+    }
+  ],
+  "contexto_real": "Especialistas apontam que uma nova reforma do Judiciário dependerá de articulação política complexa entre o governo Lula e um Congresso com perfil oposicionista a partir de 2027, envolvendo debates sobre a atuação do STF, critérios para escolha de ministros e mais de 150 propostas legislativas em tramitação.",
+  "slug": "a-paz-dos-ternos-lula-e-o-congresso-na-reforma",
+  "data": "29 de Novembro de 2026",
+  "imagem_capa": "imagens/a-paz-dos-ternos-lula-e-o-congresso-na-reforma.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/a-paz-dos-ternos-lula-e-o-congresso-na-reforma.mp3",
+  "timestamp": "2026-11-29T19:04:37.686302"
+}
