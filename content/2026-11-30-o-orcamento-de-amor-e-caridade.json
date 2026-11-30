@@ -1,0 +1,43 @@
+{
+  "titulo": "O ORÇAMENTO DE AMOR E CARIDADE",
+  "subtitulo": "Enquanto a Esplanada faz regime de papel, o Congresso injeta R$ 7,8 bilhões em vitaminas parlamentares",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "O governo pede dieta fiscal na mesa dos outros, mas o Congresso já garantiu o rodízio de emendas em 2027.",
+  "legenda_imagem": "Parlamentares ajustando a balança orçamentária com sacos de ouro debaixo do braço enquanto o ministro do planejamento chora na balança.",
+  "prompt_caricatura": "Caricatura em nanquim e guache estilo O Pasquim retratando deputados e senadores sorridentes empilhando maletas de dinheiro sobre uma balança oficial que marca defcit zero enquanto o fiel da balança quebra, traço expressivo sobre papel creme, sem textos ou marcas.",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian congressmen smiling and stacking suitcases of money on an official budgetary scale showing zero deficit while the scale breaks, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A República Federativa do Brasil encontrou finalmente a pedra filosofal da economia moderna: o superávit quântico. Enquanto a equipe econômica faz contorcionismos cirúrgicos para convencer os mercados de que a austeridade é um estado de espírito, o Congresso Nacional demonstra uma vocação magnânima para o investimento regional ao turbinar as emendas parlamentares em módicos R$ 7,8 bilhões para 2027.",
+    "Afinal, nada expressa melhor o rigor republicano do que um reajuste orçamentário que supera em três vezes a inflação oficial, provando que o dinheiro público, quando bem direcionado para as bases eleitorais dos nobres legisladores, possui uma elasticidade invejável. O relatório da Lei Orçamentária Anual, assinado com a serenidade de quem não paga a conta no fim do mês, elevou o volume para R$ 57,5 bilhões.",
+    "Explicar a dinâmica exige a sutileza de um tecnocrata de terno impecável: enquanto o Executivo é convidado a praticar o ascetismo fiscal e a cortar cafezinho na portaria, o Legislativo cumpre sua altíssima missão cívica de garantir que cada praça, calçamento e monumento estadual receba o seu devido quinhão de carinho institucional, rigorosamente imune a qualquer corte de gastos.",
+    "Ao fim e ao cabo, a sociedade pode dormir em paz sabendo que a harmonia entre os Poderes nunca esteve tão bem financiada. Resta apenas aguardar o próximo manual da Secretaria do Tesouro ensinando o cidadão comum a agradecer em versos e prosas pela honra de bancar o crescimento sustentável da alegria congressista."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "A arte de aprovar o aumento fora do ajuste enquanto o ministro finge que não viu."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "O teto de gastos que foi morar na praia e mandou lembranças."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Multiplicar bilhões três vezes acima da inflação sem perder a pose de salvador da pátria."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "A fatura carinhosamente endereçada ao contribuinte que adora pagar taxa extra de afeto."
+    }
+  ],
+  "contexto_real": "A primeira versão do relatório da Lei Orçamentária Anual (PLOA) de 2027, publicada pelo senador Eduardo Braga (MDB-AM), prevê R$ 57,5 bilhões para emendas parlamentares. O valor representa um salto de R$ 7,8 bilhões (15,7%) em relação a 2026, um índice três vezes superior à inflação acumulada pelo IPCA nos últimos 12 meses, fixada em 4,63%.",
+  "slug": "o-orcamento-de-amor-e-caridade",
+  "data": "30 de Novembro de 2026",
+  "imagem_capa": "imagens/o-orcamento-de-amor-e-caridade.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/o-orcamento-de-amor-e-caridade.mp3",
+  "timestamp": "2026-11-30T23:59:17.712147"
+}
