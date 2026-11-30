@@ -1,0 +1,43 @@
+{
+  "titulo": "150 PECS PARA ADESTRAR O TOGADO",
+  "subtitulo": "Congresso descobre que a solução para a República é engavetar mais 107 propostas na Câmara e 43 no Senado.",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "O Congresso tem 150 PECs para mudar o Judiciário, mas a única mudança real será na quantidade de café gasto nas reuniões de conciliação.",
+  "legenda_imagem": "Parlamentares e togados disputam uma partida de xadrez onde todas as peças são canetas BIC e o tabuleiro é o orçamento da União.",
+  "prompt_caricatura": "Caricatura em estilo O Pasquim e Henfil dos anos 1970, traço expressivo em nanquim com lavagem em guache sobre papel creme, retratando um parlamentar de terno brilhoso tentando empilhar 150 volumes de papel em cima de um juiz com uma toga gigantesca que dorme placidamente, sem textos ou marcas.",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian politicians and magistrates in physical comic farce, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A República Federativa do Brasil, sempre pródiga em soluções cartoriais para os próprios tropeços, acaba de atingir a marca de 150 Propostas de Emenda à Constituição (PECs) focadas exclusivíssima e inocentemente em domesticar o Poder Judiciário. É um verdadeiro cardápio gourmet de vontades legislativas: tem código de ética para quem já conhece de cor todas as leis, remanejamento de conselhos e até o fim do foro privilegiado para infrações comuns — aquele tipo de promessa que só engorda nos arquivos digitais do Senado como item de decoração burocrática.",
+    "O levantamento minucioso revela que a Câmara dos Deputados abriga 107 dessas pequenas obras-primas da retórica parlamentar, enquanto o Senado abriga outras 43. Distribuídas com a generosidade de quem distribui santinho em véspera de eleição, as propostas servem primariamente a uma altíssima finalidade institucional: manter a tocha da esperança democrática acesa enquanto os excelentíssimos senhores deputados e senadores negociam as emendas de relator do semestre que vem com a serenidade de quem assiste a uma partida de bocha.",
+    "Enquanto especialistas apontam que qualquer reforma estrutural profunda dependerá de um delicado acordo de cavalheiros entre o Palácio do Planalto e a nova composição congressual, o cidadão comum é convidado a admirar a coreografia. De um lado, o Legislativo acena com a guilhotina das 150 PECs para lembrar quem manda; do outro, o Judiciário responde com a elegância solene de quem sabe que o papel aceita absolutamente tudo, inclusive inconstitucionalidades redigidas em fonte Arial 12.",
+    "No fim do expediente, o estoque de esperança institucional é renovado sem custos adicionais para os cofres públicos, embora o custo de oportunidade da inércia continue sendo debitado religiosamente na fatura do contribuinte. Afinal, por que resolver um problema de fato quando se pode criar uma comissão especial para discutir a viabilidade de um seminário sobre a hipótese de eventual regulamentação?"
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "Arquivar 150 PECs com a mesma rapidez com que se aprova aumento de auxílio-paletó."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "Garantir o fim do foro privilegiado para a próxima geração de netos dos atuais parlamentares."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Justificar a criação de mais conselhos para fiscalizar os conselhos que já não fiscalizam nada."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "Repassar o custo operacional da harmonia entre os Poderes direto para o imposto sobre o consumo do pão francês."
+    }
+  ],
+  "contexto_real": "Levantamento recente feito com base em dados abertos do Congresso Nacional aponta a existência de pelo menos 150 Propostas de Emenda à Constituição (PECs) em tramitação na Câmara (107) e no Senado (43) com foco em alterações no Judiciário, incluindo criação de código de ética e mudanças no CNJ e CNMP.",
+  "slug": "150-pecs-para-adestrar-o-togado",
+  "data": "30 de Novembro de 2026",
+  "imagem_capa": "imagens/150-pecs-para-adestrar-o-togado.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/150-pecs-para-adestrar-o-togado.mp3",
+  "timestamp": "2026-11-30T02:34:15.167653"
+}

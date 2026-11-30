@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-29T19:04:37.775365+00:00",
+  "ultima_atualizacao": "2026-11-30T02:34:15.292231+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-11-30T02:34:15.292154+00:00",
+      "horario_brt": "30/11/2026 02:34:15",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 47.8,
+      "slug": "150-pecs-para-adestrar-o-togado",
+      "titulo": "150 PECS PARA ADESTRAR O TOGADO",
+      "imagem_tamanho_kb": 93.3,
+      "audio_tamanho_kb": 1062.8
+    },
     {
       "timestamp": "2026-11-29T19:04:37.775330+00:00",
       "horario_brt": "29/11/2026 19:04:37",
@@ -215,27 +226,9 @@
       "titulo": "LULA: O MINISTRO SOU EU E O DIA É QUANDO EU QUISER",
       "imagem_tamanho_kb": 94.5,
       "audio_tamanho_kb": 991.1
-    },
-    {
-      "timestamp": "2026-11-20T02:09:46.988348+00:00",
-      "horario_brt": "20/11/2026 02:09:46",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 80.1,
-      "slug": "o-milagre-da-caridade-com-o-cartao-dos-outros",
-      "titulo": "O MILAGRE DA CARIDADE COM O CARTÃO DOS OUTROS",
-      "imagem_tamanho_kb": 94.8,
-      "audio_tamanho_kb": 974.1
     }
   ],
   "radar_pautas": [
-    {
-      "titulo": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
-      "score": 147.6,
-      "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
-    },
     {
       "titulo": "Congresso tem 150 propostas sobre mudanças do judiciário",
       "fonte": "G1 Política",
@@ -251,18 +244,25 @@
       "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
     },
     {
-      "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-      "fonte": "Agência Brasil - Política",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-      "score": 90.5,
-      "data_pub": "Fri, 27 Nov 2026 17:41:00 -0300"
-    },
-    {
       "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
       "score": 82.8,
       "data_pub": "Fri, 27 Nov 2026 18:50:34 -0000"
+    },
+    {
+      "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
+      "fonte": "Agência Brasil - Política",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
+      "score": 82.5,
+      "data_pub": "Fri, 27 Nov 2026 17:41:00 -0300"
+    },
+    {
+      "titulo": "'Efeito Trabuco': setores financeiro e produtivo veem 'sinal positivo', ala da esquerda critica; veja a repercussão",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/27/setores-repercutem-trabuco.ghtml",
+      "score": 76.8,
+      "data_pub": "Fri, 27 Nov 2026 11:33:20 -0000"
     }
   ]
 }
