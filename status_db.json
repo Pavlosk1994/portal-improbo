@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-30T23:59:17.843142+00:00",
+  "ultima_atualizacao": "2026-12-01T17:10:24.983429+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-12-01T17:10:24.983368+00:00",
+      "horario_brt": "01/12/2026 17:10:24",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 76.3,
+      "slug": "stf-em-jejum-lula-e-o-misterio-da-cadeira-vazia",
+      "titulo": "STF EM JEJUM: LULA E O MISTÉRIO DA CADEIRA VAZIA",
+      "imagem_tamanho_kb": 94.3,
+      "audio_tamanho_kb": 879.0
+    },
     {
       "timestamp": "2026-11-30T23:59:17.843101+00:00",
       "horario_brt": "30/11/2026 23:59:17",
@@ -215,54 +226,43 @@
       "titulo": "LULA DISPENSA GPS E PILOTA O BRASIL NO SENTIMENTO",
       "imagem_tamanho_kb": 94.7,
       "audio_tamanho_kb": 1109.1
-    },
-    {
-      "timestamp": "2026-11-21T02:02:38.114188+00:00",
-      "horario_brt": "21/11/2026 02:02:38",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 32.1,
-      "slug": "lula-4-a-esquerda-ja-briga-pelo-premio",
-      "titulo": "LULA 4: A ESQUERDA JÁ BRIGA PELO PRÊMIO",
-      "imagem_tamanho_kb": 95.1,
-      "audio_tamanho_kb": 952.3
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
+      "titulo": "Vaga no STF está aberta há mais de 400 dias, e Senado ainda aguarda indicação de Lula",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
-      "score": 126.0,
-      "data_pub": "Mon, 30 Nov 2026 03:00:01 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/vaga-no-stf-esta-aberta-ha-mais-de-400-dias-e-senado-ainda-aguarda-indicacao-de-lula.ghtml",
+      "score": 100.8,
+      "data_pub": "Tue, 01 Dec 2026 03:00:00 -0000"
+    },
+    {
+      "titulo": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/lula-parlamentares-e-ministros-participam-de-velorio-de-eunicio-no-congresso-nacional.ghtml",
+      "score": 94.6,
+      "data_pub": "Tue, 01 Dec 2026 13:46:58 -0000"
+    },
+    {
+      "titulo": "Autoridades e entidades parabenizam Geraldo Alckmin por indicação ao Ministério da Segurança",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
+      "score": 92.4,
+      "data_pub": "Mon, 30 Nov 2026 23:36:14 -0000"
     },
     {
       "titulo": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml",
-      "score": 92.2,
+      "score": 85.2,
       "data_pub": "Mon, 30 Nov 2026 21:12:31 -0000"
-    },
-    {
-      "titulo": "Salomão e Ney Bello são os favoritos da ala do STF alinhada a Lula para vaga no Supremo",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/stf-salomao-ney-bello.ghtml",
-      "score": 90.0,
-      "data_pub": "Mon, 30 Nov 2026 13:48:52 -0000"
     },
     {
       "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
-      "score": 89.6,
+      "score": 81.6,
       "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
-    },
-    {
-      "titulo": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
-      "score": 87.4,
-      "data_pub": "Mon, 30 Nov 2026 21:58:00 -0000"
     }
   ]
 }

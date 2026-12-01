@@ -1,0 +1,43 @@
+{
+  "titulo": "STF EM JEJUM: LULA E O MISTÉRIO DA CADEIRA VAZIA",
+  "subtitulo": "Quatrocentos dias de silêncio absoluto no plenário enquanto o Planalto testa a paciência da República.",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "400 dias de vaga aberta no STF: o governo descobriu que o Brasil funciona muito melhor quando o Judiciário está em modo de espera.",
+  "legenda_imagem": "O Planalto exibe a elegância de um vazio institucional enquanto o calendário legislativo implora por uma indicação.",
+  "prompt_caricatura": "Caricatura de Luiz Inácio Lula da Silva sentado em uma cadeira presidencial enorme e vazia, segurando uma lupa e olhando para uma cadeira do STF coberta por uma teia de aranha gigante, estilo nanquim e guache, traço expressionista, tons pastéis terrosos, papel envelhecido, alta qualidade artística.",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian President Luiz Inacio Lula da Silva sitting on a massive, empty presidential chair, holding a magnifying glass and staring at a dusty, spider-webbed Supreme Court judge chair, vintage 1970s Brazilian satirical press style, expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "Dizem que o silêncio é a forma mais refinada de diálogo, e o Palácio do Planalto parece decidido a transformar a vacância no Supremo em uma nova modalidade de meditação transcendental. São mais de 400 dias em que a cadeira, outrora ocupada por Luís Roberto Barroso, serve apenas como um monumento ao minimalismo burocrático, ignorando solenemente a urgência do Senado.",
+    "O governo trata a indicação como quem escolhe o sabor de um sorvete em um dia de tempestade: com a calma de quem acredita que o tempo é uma construção burguesa. Após o Senado declinar da oferta de Jorge Messias, a estratégia de Lula parece ter migrado para o campo da espera infinita, como se a cadeira, deixada à própria sorte, pudesse eventualmente se preencher sozinha por osmose democrática.",
+    "Enquanto isso, nos corredores do Congresso, a ansiedade parlamentar é compensada pela inércia palaciana. É um raro momento de harmonia entre os poderes: um lado finge que está procurando o nome ideal com lupa de relojoeiro, enquanto o outro finge que se importa com a ausência de um magistrado enquanto os prazos legislativos correm para o recesso de fim de ano.",
+    "Ao fim de 400 dias, a lição que fica é a de que a governabilidade não depende de juízes, mas da capacidade de transformar uma crise institucional em um hiato prolongado e silencioso. Se o país precisa de uma decisão, que espere: a República entrou em modo de economia de energia e não há portaria interministerial que apresse o cronograma de quem decidiu que o vácuo é a melhor política."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "A arte de engavetar a própria necessidade de indicação por mais de um ano."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "Indicações que surgem e desaparecem no horizonte político como miragens no deserto."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Economizar o salário de um ministro por 400 dias é a nova austeridade do Planalto."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "A conta do silêncio institucional chega sempre, mas quem paga é o cidadão que aguarda a justiça."
+    }
+  ],
+  "contexto_real": "A vaga no Supremo Tribunal Federal (STF) está aberta desde a aposentadoria do ministro Luís Roberto Barroso em outubro de 2025. Após a rejeição do nome de Jorge Messias pelo Senado em abril de 2026, o governo Lula completou 400 dias sem titular para o posto, sendo este o período de vacância mais longo desde a redemocratização do Brasil.",
+  "slug": "stf-em-jejum-lula-e-o-misterio-da-cadeira-vazia",
+  "data": "01 de December de 2026",
+  "imagem_capa": "imagens/stf-em-jejum-lula-e-o-misterio-da-cadeira-vazia.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/stf-em-jejum-lula-e-o-misterio-da-cadeira-vazia.mp3",
+  "timestamp": "2026-12-01T17:10:24.889952"
+}
