@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-01T17:10:24.983429+00:00",
+  "ultima_atualizacao": "2026-12-02T16:39:14.766166+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-12-02T16:39:14.766134+00:00",
+      "horario_brt": "02/12/2026 16:39:14",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 41.3,
+      "slug": "o-leilao-do-asfalto-kassab-e-o-mdb-na-briga",
+      "titulo": "O LEILÃO DO ASFALTO: KASSAB E O MDB NA BRIGA",
+      "imagem_tamanho_kb": 98.3,
+      "audio_tamanho_kb": 859.9
+    },
     {
       "timestamp": "2026-12-01T17:10:24.983368+00:00",
       "horario_brt": "01/12/2026 17:10:24",
@@ -215,54 +226,43 @@
       "titulo": "AS VAGAS NO STF E O CURRÍCULO DE CARTEIRINHA",
       "imagem_tamanho_kb": 98.7,
       "audio_tamanho_kb": 1007.3
-    },
-    {
-      "timestamp": "2026-11-21T17:56:23.869357+00:00",
-      "horario_brt": "21/11/2026 17:56:23",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 86.4,
-      "slug": "lula-dispensa-gps-e-pilota-o-brasil-no-sentimento",
-      "titulo": "LULA DISPENSA GPS E PILOTA O BRASIL NO SENTIMENTO",
-      "imagem_tamanho_kb": 94.7,
-      "audio_tamanho_kb": 1109.1
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "Vaga no STF está aberta há mais de 400 dias, e Senado ainda aguarda indicação de Lula",
+      "titulo": "PT e PSD negociam Ministério das Cidades para Kassab; mudança desagrada ao MDB, que quer compensação",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/vaga-no-stf-esta-aberta-ha-mais-de-400-dias-e-senado-ainda-aguarda-indicacao-de-lula.ghtml",
-      "score": 100.8,
-      "data_pub": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/pt-e-psd-negociam-ministerio-das-cidades-para-kassab-mudanca-desagrada-ao-mdb-que-quer-compensacao.ghtml",
+      "score": 110.4,
+      "data_pub": "Tue, 01 Dec 2026 22:41:52 -0000"
     },
     {
-      "titulo": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
+      "titulo": "Escala 6x1: Dino dá cinco dias para governo explicar regras de decreto de Lula",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/lula-parlamentares-e-ministros-participam-de-velorio-de-eunicio-no-congresso-nacional.ghtml",
-      "score": 94.6,
-      "data_pub": "Tue, 01 Dec 2026 13:46:58 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/12/02/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.ghtml",
+      "score": 107.8,
+      "data_pub": "Wed, 02 Dec 2026 14:41:03 -0000"
+    },
+    {
+      "titulo": "Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congresso",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
+      "score": 106.6,
+      "data_pub": "Wed, 02 Dec 2026 13:34:26 -0000"
     },
     {
       "titulo": "Autoridades e entidades parabenizam Geraldo Alckmin por indicação ao Ministério da Segurança",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
-      "score": 92.4,
+      "score": 82.4,
       "data_pub": "Mon, 30 Nov 2026 23:36:14 -0000"
     },
     {
-      "titulo": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF",
+      "titulo": "Senado vota projeto que facilita a indicação de políticos para o comando de agências reguladoras nesta quarta",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml",
-      "score": 85.2,
-      "data_pub": "Mon, 30 Nov 2026 21:12:31 -0000"
-    },
-    {
-      "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/02/senado-vota-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras-nesta-quarta.ghtml",
       "score": 81.6,
-      "data_pub": "Sun, 29 Nov 2026 03:00:00 -0000"
+      "data_pub": "Wed, 02 Dec 2026 03:00:00 -0000"
     }
   ]
 }

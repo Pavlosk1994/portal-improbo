@@ -1,0 +1,43 @@
+{
+  "titulo": "O LEILÃO DO ASFALTO: KASSAB E O MDB NA BRIGA",
+  "subtitulo": "Ministério das Cidades vira chaveiro de luxo na bacia das almas da Esplanada",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "Governo troca o asfalto por um cargo e o MDB chora porque queria continuar inaugurando buraco com carinho.",
+  "legenda_imagem": "Gilberto Kassab e emedebistas disputando a facão o controle de uma maquete de praça pública enquanto o contribuinte paga o meio-fio.",
+  "prompt_caricatura": "Charge satírica no estilo O Pasquim retratando Gilberto Kassab com um sorriso felino de terno impecável negociando uma maquete do Ministério das Cidades com líderes do MDB choramingando, traço de nanquim e guache sobre papel creme, sem textos ou marcas.",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian politicians Gilberto Kassab and MDB party leaders fighting over a miniature city model in a smoky backroom, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A Esplanada dos Ministérios atingiu o ápice de sua vocação imobiliária com a nova rodada de permutas de pastas entre a cúpula governista e o Centrão. Desta vez, o cobiçado Ministério das Cidades virou a joia da coroa em uma negociação de balcão que envolve o apetite insaciável do PSD de Gilberto Kassab e o desespero litúrgico do MDB, que chora as pitangas por perder o controle do concreto armado.",
+    "Para a legenda de Kassab, a pasta representa a ferramenta perfeita de engenharia municipalista, aquela ciência exata que consiste em inaugurar praças com o nome da tia do prefeito antes do período eleitoral. O argumento técnico da turma do PSD é impecável: afinal, ninguém entende mais de articulação urbana do que quem consegue estar na base e na oposição ao mesmo tempo desde o Império.",
+    "Do outro lado, a ala emedebista na Câmara dos Deputados reagiu com a indignação comovente de quem perdeu o lugar na fila da merenda. Os parlamentares alegam, com a seriedade de quem redige um tratado de paz, que os projetos da área demoram a ser executados — como se a lentidão burocrática fosse um defeito de fabricação e não a própria razão de ser da República Federativa do Brasil.",
+    "Enquanto os gabinetes calculam o metro quadrado do asfalto e o rateio de cargos com a precisão de agiotas refinados, o contribuinte assiste a mais um capítulo da alta teologia do orçamento impositivo. Afinal, trocar de ministro é apenas um detalhe estético na grandiosa obra de manter tudo exatamente igual, desde que o mandato continue garantido."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "Trocar de partido é apenas uma formalidade burocrática para quem já nasceu com crachá."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "O asfalto dura menos que a coligação partidária no segundo turno."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Emenda parlamentar convertida em praça pública com busto de bronze."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "A fatura da coalizão sempre chega com juros de mora para o cidadão."
+    }
+  ],
+  "contexto_real": "O presidente do PSD, Gilberto Kassab, negocia com o governo a entrega do Ministério das Cidades para o seu partido, atualmente sob o comando do MDB. A movimentação gerou insatisfação na ala do MDB ligada à Câmara dos Deputados, que argumenta ter um perfil municipalista consolidado na pasta e exige compensações políticas pela perda do espaço.",
+  "slug": "o-leilao-do-asfalto-kassab-e-o-mdb-na-briga",
+  "data": "02 de December de 2026",
+  "imagem_capa": "imagens/o-leilao-do-asfalto-kassab-e-o-mdb-na-briga.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/o-leilao-do-asfalto-kassab-e-o-mdb-na-briga.mp3",
+  "timestamp": "2026-12-02T16:39:14.677037"
+}
