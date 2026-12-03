@@ -1,0 +1,43 @@
+{
+  "titulo": "O LEILÃO DO AJUSTE: O NOVO CÁLCULO DO AMOR",
+  "subtitulo": "Governo convoca balcão de negócios para explicar por que cortar despesas alheias é a mais pura alta costura da democracia.",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "Governo agora precisa de calculadora científica e sacola de emendas para provar que cortar gasto dos outros é ato de amor pátrio.",
+  "legenda_imagem": "Líderes partidários e ministros jogam roleta russa com planilhas orçamentárias na antessala da Esplanada.",
+  "prompt_caricatura": "Caricatura em estilo O Pasquim dos anos 70 mostrando ministros e líderes partidários negociando fatias de um bolo em formato de cofre blindado, nanquim e guache sobre papel creme",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian politicians negotiating budget slices around a giant iron safe, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A Esplanada dos Ministérios amanheceu com o cheiro inconfundível de alfaiataria fina misturada com balcão de feira. Com a fineza de quem calcula o milímetro exato do teto de gastos alheios, o Palácio do Planalto prepara a segunda etapa do ajuste fiscal, prometendo mais uma rodada de cirurgia plástica orçamentária para fechar as contas de 2027.",
+    "Para que a matemática criativa funcione sem arranhar a liturgia do cargo, o governo descobriu que a arte de governar com a Frente Ampla e o Centrão consiste basicamente em transformar cada centavo economizado em uma nova obra de engenharia semântica. Afinal, explicar à sociedade que o enxugamento de privilégios e repasses é, na verdade, um banquete de responsabilidade fiscal exige toda a diplomacia dos ternos engravatados.",
+    "Do outro lado do parlatório, a bancada de negociação já afia os argumentos e as planilhas de emendas. O voto de confiança concedido pelo Congresso na primeira etapa — devidamente chancelado por centenas de votos e muita conversa ao pé do ouvido — provou que o patriotismo brasileiro é uma virtude elástica, perfeitamente ajustável ao tamanho da bancada e à urgência dos prazos regimentais.",
+    "Enquanto os gabinetes calculam a economia de dezenas de bilhões de reais para o futuro, o contribuinte assiste ao espetáculo da autopeça burocrática, torcendo para que o saldo dessa engenharia financeira sobrem pelo menos as migalhas do pão de cada dia, devidamente carimbadas por pareceres da AGU."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "Quando o veto vira carinho institucional e a emenda parlamentar ganha status de dogma."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "Projetos de economia de longo prazo impressos com prazo de validade vencido."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "A arte milenar de fechar o déficit usando apenas retórica e boa vontade alheia."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "Fatura enviada diretamente para o cidadão com selo de garantia da República."
+    }
+  ],
+  "contexto_real": "O governo articula no Congresso a votação da segunda etapa do ajuste fiscal para o próximo ano. A primeira etapa foi aprovada em novembro, prevendo uma economia de até R$ 56 bilhões em 2027 por meio de cortes de despesas e revisão de benefícios, servindo como teste para a base aliada e o Centrão.",
+  "slug": "o-leilao-do-ajuste-o-novo-calculo-do-amor",
+  "data": "03 de December de 2026",
+  "imagem_capa": "imagens/o-leilao-do-ajuste-o-novo-calculo-do-amor.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/o-leilao-do-ajuste-o-novo-calculo-do-amor.mp3",
+  "timestamp": "2026-12-03T20:57:17.594977"
+}

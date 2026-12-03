@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-02T16:39:14.766166+00:00",
+  "ultima_atualizacao": "2026-12-03T20:57:17.769454+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-12-03T20:57:17.769416+00:00",
+      "horario_brt": "03/12/2026 20:57:17",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 65.4,
+      "slug": "o-leilao-do-ajuste-o-novo-calculo-do-amor",
+      "titulo": "O LEILÃO DO AJUSTE: O NOVO CÁLCULO DO AMOR",
+      "imagem_tamanho_kb": 97.0,
+      "audio_tamanho_kb": 865.0
+    },
     {
       "timestamp": "2026-12-02T16:39:14.766134+00:00",
       "horario_brt": "02/12/2026 16:39:14",
@@ -215,54 +226,43 @@
       "titulo": "MILAGRE EM BRASÍLIA: DEPUTADOS TRABALHAM NA SEGUNDA",
       "imagem_tamanho_kb": 98.2,
       "audio_tamanho_kb": 1130.3
-    },
-    {
-      "timestamp": "2026-11-22T01:04:32.249406+00:00",
-      "horario_brt": "22/11/2026 01:04:32",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 33.5,
-      "slug": "as-vagas-no-stf-e-o-curriculo-de-carteirinha",
-      "titulo": "AS VAGAS NO STF E O CURRÍCULO DE CARTEIRINHA",
-      "imagem_tamanho_kb": 98.7,
-      "audio_tamanho_kb": 1007.3
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "PT e PSD negociam Ministério das Cidades para Kassab; mudança desagrada ao MDB, que quer compensação",
+      "titulo": "Ajuste fiscal: nova votação no Congresso vai testar negociações de Lula com Centrão e Frente Ampla",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/pt-e-psd-negociam-ministerio-das-cidades-para-kassab-mudanca-desagrada-ao-mdb-que-quer-compensacao.ghtml",
-      "score": 110.4,
-      "data_pub": "Tue, 01 Dec 2026 22:41:52 -0000"
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/ajuste-fiscal-nova-votacao-no-congresso-vai-testar-negociacoes-de-lula-com-centrao-e-frente-ampla.ghtml",
+      "score": 118.8,
+      "data_pub": "Thu, 03 Dec 2026 12:21:23 -0000"
     },
     {
-      "titulo": "Escala 6x1: Dino dá cinco dias para governo explicar regras de decreto de Lula",
+      "titulo": "Ministério da Segurança terá PF e PRF e atuará contra o crime; Justiça cuidará de políticas sobre drogas e terá Abin",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/02/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.ghtml",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml",
       "score": 107.8,
-      "data_pub": "Wed, 02 Dec 2026 14:41:03 -0000"
+      "data_pub": "Thu, 03 Dec 2026 19:35:09 -0000"
     },
     {
-      "titulo": "Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congresso",
+      "titulo": "Lula responde 'muitas mulheres' ao ser questionado sobre indicação feminina ao STF",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
-      "score": 106.6,
-      "data_pub": "Wed, 02 Dec 2026 13:34:26 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/lula-responde-muitas-mulheres-ao-ser-questionado-sobre-indicacao-feminina-ao-stf.ghtml",
+      "score": 105.4,
+      "data_pub": "Thu, 03 Dec 2026 15:25:25 -0000"
     },
     {
-      "titulo": "Autoridades e entidades parabenizam Geraldo Alckmin por indicação ao Ministério da Segurança",
+      "titulo": "Congresso promulga PEC da Segurança nesta quinta; Alckmin cuidará da área em novo ministério de Lula",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
-      "score": 82.4,
-      "data_pub": "Mon, 30 Nov 2026 23:36:14 -0000"
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
+      "score": 103.2,
+      "data_pub": "Thu, 03 Dec 2026 03:00:00 -0000"
     },
     {
-      "titulo": "Senado vota projeto que facilita a indicação de políticos para o comando de agências reguladoras nesta quarta",
+      "titulo": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/02/senado-vota-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras-nesta-quarta.ghtml",
-      "score": 81.6,
-      "data_pub": "Wed, 02 Dec 2026 03:00:00 -0000"
+      "link": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
+      "score": 101.8,
+      "data_pub": "Thu, 03 Dec 2026 20:15:05 -0000"
     }
   ]
 }
