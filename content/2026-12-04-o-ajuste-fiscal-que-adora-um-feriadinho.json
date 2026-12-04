@@ -1,0 +1,43 @@
+{
+  "titulo": "O AJUSTE FISCAL QUE ADORA UM FERIADINHO",
+  "subtitulo": "Governo adia corte de gastos para a próxima semana e mercado entra em pânico técnico após descobrir que planilhas também tiram folga.",
+  "categoria": "Comédia de Costumes",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "O ajuste fiscal está tão devagar que o contribuinte vai pagar a conta por sedex a cobrar na próxima gestão.",
+  "legenda_imagem": "Ministros e parlamentares negociando vírgulas em planilhas enquanto o déficit público faz flexões na esplanada.",
+  "prompt_caricatura": "Caricatura de ministros engravatados e parlamentares ao redor de uma mesa de reuniões, medindo centímetros de grossura de uma PEC com réguas de alfaiate, traço nanquim expressivo e aquarela guache em papel creme, estilo O Pasquim.",
+  "prompt_caricatura_en": "Detailed English visual prompt of the satirical political cartoon scene: caricature of Brazilian ministers and congressional leaders in sharp suits measuring a giant fiscal adjustment bill with a tailor ruler around a cluttered desk, vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos, NO watermark",
+  "corpo": [
+    "A República Federativa do Brasil alcançou mais um patamar inédito na física quântica burocrática: a PEC do Ajuste Fiscal que existe, mas recusa-se a sair do forno por incompatibilidade alérgica com o final de semana. Em uma demonstração sublime de planejamento republicano, o governo decidiu que cortar gastos exige tanta delicadeza quanto desarmar uma bomba relógio com luvas de boxe, justificando o adiamento do pacote para a próxima semana.",
+    "Enquanto os operadores do mercado financeiro medem a pressão arterial com base na quantidade de parágrafos incluídos no projeto de lei, a cúpula governista e os presidentes da Câmara e do Senado debatem em gabinetes refrigerados o sexo dos anjos fiscais. Afinal, por que apressar a contenção de despesas quando se pode gastar mais alguns dias discutindo onde colocar a vírgula que vai encantar os editoriais de economia?",
+    "Do outro lado da Esplanada, a bancada do Centrão assiste ao balé orçamentário com a serenidade de quem sabe que qualquer economia proposta no papel será devidamente compensada por emendas parlamentares na mesma proporção. A harmonia entre os poderes nunca esteve tão garantida, especialmente na arte milenar de empurrar o déficit para o próximo trimestre com um sorriso nos lábios e uma caneta Bic estragada.",
+    "No fim das contas, o contribuinte brasileiro pode dormir tranquilo sabendo que a segunda etapa do ajuste fiscal está sendo tratada com o máximo de carinho e procrastinação. Resta apenas saber se o buraco nas contas públicas aceitará esperar pacientemente até segunda-feira ou se ele resolverá estourar no meio do expediente sem avisar o cerimonial."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia da Rasteira",
+      "texto": "A arte de prometer superávit na segunda e negociar jabuti na sexta."
+    },
+    {
+      "titulo": "A Promessa de Papelão",
+      "texto": "A PEC que viaja mais devagar que correspondência dos Correios em dezembro."
+    },
+    {
+      "titulo": "O Malabarismo Fiscal",
+      "texto": "Fazer caber o rombo de um transatlântico na margem de erro de uma planilha de Excel."
+    },
+    {
+      "titulo": "O Boleto Soberano",
+      "texto": "A fatura que nunca vence para o Estado, mas chega com juros diários para o cidadão."
+    }
+  ],
+  "contexto_real": "O governo federal adiou para a próxima semana (segunda ou terça-feira) o envio da segunda etapa do ajuste fiscal ao Congresso Nacional, que inclui uma Proposta de Emenda à Constituição (PEC) e um projeto de lei. O atraso ocorreu devido a divergências de última hora e ajustes nos textos, debatidos em reunião no Ministério do Planejamento com ministros e os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre.",
+  "slug": "o-ajuste-fiscal-que-adora-um-feriadinho",
+  "data": "04 de December de 2026",
+  "imagem_capa": "imagens/o-ajuste-fiscal-que-adora-um-feriadinho.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/o-ajuste-fiscal-que-adora-um-feriadinho.mp3",
+  "timestamp": "2026-12-04T19:40:26.788694"
+}

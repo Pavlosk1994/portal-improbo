@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-04T10:36:54.160005+00:00",
+  "ultima_atualizacao": "2026-12-04T19:40:26.866814+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-12-04T19:40:26.866777+00:00",
+      "horario_brt": "04/12/2026 19:40:26",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 96.5,
+      "slug": "o-ajuste-fiscal-que-adora-um-feriadinho",
+      "titulo": "O AJUSTE FISCAL QUE ADORA UM FERIADINHO",
+      "imagem_tamanho_kb": 95.2,
+      "audio_tamanho_kb": 904.2
+    },
     {
       "timestamp": "2026-12-04T10:36:54.159961+00:00",
       "horario_brt": "04/12/2026 10:36:54",
@@ -215,40 +226,15 @@
       "titulo": null,
       "imagem_tamanho_kb": 62.2,
       "audio_tamanho_kb": 74.1
-    },
-    {
-      "timestamp": "2026-11-23T01:29:32.429503+00:00",
-      "horario_brt": "23/11/2026 01:29:32",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 66.4,
-      "slug": "prefeito-agora-e-general-de-esquina",
-      "titulo": "PREFEITO AGORA É GENERAL DE ESQUINA",
-      "imagem_tamanho_kb": 95.0,
-      "audio_tamanho_kb": 908.4
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "Ministério da Segurança terá PF e PRF e atuará contra o crime; Justiça cuidará de políticas sobre drogas e terá Abin",
+      "titulo": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
       "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml",
-      "score": 100.8,
-      "data_pub": "Thu, 03 Dec 2026 19:35:09 -0000"
-    },
-    {
-      "titulo": "Congresso promulga PEC, e Lula assina medida que recria o Ministério da Segurança Pública",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-condicao-colocada-por-lula-para-recriacao-de-ministerio.ghtml",
-      "score": 100.8,
-      "data_pub": "Thu, 03 Dec 2026 14:34:39 -0000"
-    },
-    {
-      "titulo": "Lula responde 'muitas mulheres' ao ser questionado sobre indicação feminina ao STF",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/lula-responde-muitas-mulheres-ao-ser-questionado-sobre-indicacao-feminina-ao-stf.ghtml",
-      "score": 98.4,
-      "data_pub": "Thu, 03 Dec 2026 15:25:25 -0000"
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/ajustes-finais-atrasam-envio-da-segunda-etapa-do-ajuste-fiscal-ao-congresso-e-desagradam-o-mercado.ghtml",
+      "score": 109.0,
+      "data_pub": "Fri, 04 Dec 2026 14:43:26 -0000"
     },
     {
       "titulo": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
@@ -258,11 +244,25 @@
       "data_pub": "Thu, 03 Dec 2026 20:15:05 -0000"
     },
     {
+      "titulo": "Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Toffoli, Gilmar e Zanin acompanham relator",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml",
+      "score": 93.6,
+      "data_pub": "Fri, 04 Dec 2026 03:00:00 -0000"
+    },
+    {
       "titulo": "Congresso promulga PEC da Segurança nesta quinta; Alckmin cuidará da área em novo ministério de Lula",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
       "score": 93.2,
       "data_pub": "Thu, 03 Dec 2026 03:00:00 -0000"
+    },
+    {
+      "titulo": "Ao votar pela validade de lei que pode beneficiar Bolsonaro, Moraes diz que grupo do ex-presidente agiu de forma 'covarde' e 'traiçoeira'",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/04/ao-votar-pela-validade-de-lei-que-beneficia-bolsonaro-moraes-diz-que-grupo-do-ex-presidente-agiu-de-forma-covarde-e-traicoeira.ghtml",
+      "score": 92.2,
+      "data_pub": "Fri, 04 Dec 2026 14:36:21 -0000"
     }
   ]
 }
