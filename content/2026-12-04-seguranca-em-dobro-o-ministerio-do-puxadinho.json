@@ -1,0 +1,43 @@
+{
+  "titulo": "SEGURANÇA EM DOBRO: O MINISTÉRIO DO PUXADINHO",
+  "subtitulo": "Governo aplica a tese da mitose burocrática para garantir que, se nada funcionar, a culpa seja dividida por dois gabinetes",
+  "categoria": "Crônica Política",
+  "tempo_leitura": "2 min de leitura",
+  "autor": "Redação Ácida",
+  "destaque": true,
+  "frase_disparo_zap": "Lula dividiu o Ministério da Justiça como quem divide conta de boteco: Alckmin fica com a polícia e o resto fica com a esperança.",
+  "legenda_imagem": "Alckmin recebe o distintivo de Xerife-Geral da República enquanto Lula tenta explicar que a Abin agora é um anexo da Secretaria de Entorpecentes.",
+  "prompt_caricatura": "Caricatura em nanquim e guache de Lula e Geraldo Alckmin. Lula, com um sorriso astuto, usa uma serra elétrica para cortar ao meio um prédio imponente rotulado como 'Ministério da Justiça'. Alckmin, com sua expressão impávida e formal de 'picolé de chuchu', recebe a metade que contém viaturas da PF e da PRF, enquanto veste um quepe policial sobre o terno impecável. A outra metade do prédio, com a Abin e papéis sobre drogas, fica pendurada por um fio. Estilo clássico do Pasquim, traços de Henfil, papel envelhecido, sem textos ou logos.",
+  "prompt_caricatura_en": "Detailed political caricature in ink and gouache of Luiz Inácio Lula da Silva and Geraldo Alckmin. Lula, with a cunning smile, uses a chainsaw to cut a grand building labeled 'Ministry of Justice' in half. Alckmin, with his characteristic stiff and formal expression, receives the half containing PF and PRF police cars while wearing a police cap over his suit. The other half of the building, with intelligence files and drug policy papers, hangs by a thread. Vintage 1970s Brazilian satirical press style (O Pasquim/Henfil), expressive ink cross-hatching, gouache watercolor wash on cream paper, strictly NO text, NO logos.",
+  "corpo": [
+    "Brasília acaba de provar que a física quântica é real: um único problema de segurança pública agora pode ocupar dois ministérios ao mesmo tempo sem que nenhum deles precise, necessariamente, resolvê-lo. O anúncio da criação do Ministério da Segurança Pública é a consagração da 'Mitose de Esplanada', onde um órgão se divide em dois para garantir que o número de cargos de confiança se multiplique, mantendo a massa crítica de ineficiência constante.",
+    "Geraldo Alckmin, o vice-presidente que habita o vácuo de poder com a elegância de um monge beneditino, agora é o Xerife-Mor. Ao assumir o comando da Polícia Federal e da Rodoviária, o 'Picolé de Chuchu' ganha finalmente uma cobertura de granito. A ideia é genial: se a criminalidade não cair, Alckmin pode simplesmente emitir uma nota técnica em latim explicando que a integração federativa ainda está em fase de maturação protocolar, enquanto ajusta o nó da gravata diante de um espelho da AGU.",
+    "Do outro lado da cerca, o Ministério da Justiça foi reduzido a uma espécie de 'Secretaria de Assuntos Aleatórios e Espionagem Doméstica'. Ficar com a Abin e as políticas sobre drogas é o equivalente institucional a receber o CD de brinde de uma revista que você não assinou. O governo jura que a separação é estratégica, mas qualquer observador com dois neurônios funcionais percebe que se trata apenas de um rearranjo de cadeiras na orquestra do Titanic, onde o importante é que todos os músicos tenham foro privilegiado.",
+    "No fim das contas, a fatura dessa engenharia política será apresentada ao contribuinte com o selo de 'Eficiência Administrativa'. Enquanto o crime organizado se moderniza com criptomoedas e drones, o Estado brasileiro responde com o que sabe fazer de melhor: criar um novo carimbo, um novo organograma e uma nova placa de latão na porta de um gabinete. A segurança pública agora tem dois pais; resta saber quem vai pagar a pensão quando o índice de criminalidade bater à porta pedindo satisfação."
+  ],
+  "milagres": [
+    {
+      "titulo": "A Liturgia do Cassetete",
+      "texto": "Alckmin transmuta sua aura de médico do interior em autoridade policial por força de um decreto assinado às pressas."
+    },
+    {
+      "titulo": "O Milagre da Multiplicação",
+      "texto": "Onde havia uma assessoria de imprensa, agora haverá duas, dobrando a capacidade de não responder perguntas difíceis."
+    },
+    {
+      "titulo": "A Blindagem Burocrática",
+      "texto": "A criação de um novo ministério funciona como um airbag político: em caso de colisão com a realidade, o impacto é absorvido pela papelada."
+    },
+    {
+      "titulo": "O Radar da Inovação",
+      "texto": "A PRF agora responderá ao Vice-Presidente, garantindo que o excesso de velocidade política seja devidamente multado pela burocracia."
+    }
+  ],
+  "contexto_real": "O presidente Lula assinou uma Medida Provisória criando o Ministério da Segurança Pública, desmembrando-o do Ministério da Justiça. A nova pasta, comandada pelo vice-presidente Geraldo Alckmin, terá controle sobre a Polícia Federal (PF) e a Polícia Rodoviária Federal (PRF). O Ministério da Justiça permanecerá com a gestão da Abin (Agência Brasileira de Inteligência) e as políticas públicas sobre drogas, em um movimento que visa dar foco específico ao combate à criminalidade organizada.",
+  "slug": "seguranca-em-dobro-o-ministerio-do-puxadinho",
+  "data": "04 de December de 2026",
+  "imagem_capa": "imagens/seguranca-em-dobro-o-ministerio-do-puxadinho.jpg",
+  "credito_imagem": "Arte: Card Tipográfico Editorial / ÍMPROBO",
+  "audio_url": "audio/seguranca-em-dobro-o-ministerio-do-puxadinho.mp3",
+  "timestamp": "2026-12-04T10:36:54.065119"
+}

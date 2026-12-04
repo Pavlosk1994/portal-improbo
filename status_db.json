@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-03T20:57:17.769454+00:00",
+  "ultima_atualizacao": "2026-12-04T10:36:54.160005+00:00",
   "status_apis": {
     "gemini": "online",
     "feeds": "online",
@@ -7,6 +7,17 @@
     "vercel": "online"
   },
   "historico_execucoes": [
+    {
+      "timestamp": "2026-12-04T10:36:54.159961+00:00",
+      "horario_brt": "04/12/2026 10:36:54",
+      "status": "SUCESSO",
+      "motivo": "Publicação normal validada",
+      "duracao_segundos": 89.5,
+      "slug": "seguranca-em-dobro-o-ministerio-do-puxadinho",
+      "titulo": "SEGURANÇA EM DOBRO: O MINISTÉRIO DO PUXADINHO",
+      "imagem_tamanho_kb": 95.2,
+      "audio_tamanho_kb": 1102.8
+    },
     {
       "timestamp": "2026-12-03T20:57:17.769416+00:00",
       "horario_brt": "03/12/2026 20:57:17",
@@ -215,54 +226,43 @@
       "titulo": "PREFEITO AGORA É GENERAL DE ESQUINA",
       "imagem_tamanho_kb": 95.0,
       "audio_tamanho_kb": 908.4
-    },
-    {
-      "timestamp": "2026-11-22T18:23:03.412161+00:00",
-      "horario_brt": "22/11/2026 18:23:03",
-      "status": "SUCESSO",
-      "motivo": "Publicação normal validada",
-      "duracao_segundos": 99.8,
-      "slug": "milagre-em-brasilia-deputados-trabalham-na-segunda",
-      "titulo": "MILAGRE EM BRASÍLIA: DEPUTADOS TRABALHAM NA SEGUNDA",
-      "imagem_tamanho_kb": 98.2,
-      "audio_tamanho_kb": 1130.3
     }
   ],
   "radar_pautas": [
     {
-      "titulo": "Ajuste fiscal: nova votação no Congresso vai testar negociações de Lula com Centrão e Frente Ampla",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/ajuste-fiscal-nova-votacao-no-congresso-vai-testar-negociacoes-de-lula-com-centrao-e-frente-ampla.ghtml",
-      "score": 118.8,
-      "data_pub": "Thu, 03 Dec 2026 12:21:23 -0000"
-    },
-    {
       "titulo": "Ministério da Segurança terá PF e PRF e atuará contra o crime; Justiça cuidará de políticas sobre drogas e terá Abin",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml",
-      "score": 107.8,
+      "score": 100.8,
       "data_pub": "Thu, 03 Dec 2026 19:35:09 -0000"
+    },
+    {
+      "titulo": "Congresso promulga PEC, e Lula assina medida que recria o Ministério da Segurança Pública",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-condicao-colocada-por-lula-para-recriacao-de-ministerio.ghtml",
+      "score": 100.8,
+      "data_pub": "Thu, 03 Dec 2026 14:34:39 -0000"
     },
     {
       "titulo": "Lula responde 'muitas mulheres' ao ser questionado sobre indicação feminina ao STF",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/politica/noticia/2026/12/03/lula-responde-muitas-mulheres-ao-ser-questionado-sobre-indicacao-feminina-ao-stf.ghtml",
-      "score": 105.4,
+      "score": 98.4,
       "data_pub": "Thu, 03 Dec 2026 15:25:25 -0000"
-    },
-    {
-      "titulo": "Congresso promulga PEC da Segurança nesta quinta; Alckmin cuidará da área em novo ministério de Lula",
-      "fonte": "G1 Política",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
-      "score": 103.2,
-      "data_pub": "Thu, 03 Dec 2026 03:00:00 -0000"
     },
     {
       "titulo": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
       "fonte": "G1 Política",
       "link": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
-      "score": 101.8,
+      "score": 94.8,
       "data_pub": "Thu, 03 Dec 2026 20:15:05 -0000"
+    },
+    {
+      "titulo": "Congresso promulga PEC da Segurança nesta quinta; Alckmin cuidará da área em novo ministério de Lula",
+      "fonte": "G1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml",
+      "score": 93.2,
+      "data_pub": "Thu, 03 Dec 2026 03:00:00 -0000"
     }
   ]
 }
